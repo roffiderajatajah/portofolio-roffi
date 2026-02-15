@@ -1,0 +1,396 @@
+.main-nav__brand {
+  font-family: "Sora", sans-serif;
+  font-weight: 700;
+}
+
+.main-nav__toggle {
+  border: 2px solid #101010;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  background: #ffffff;
+}
+
+.main-nav__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 4.9rem;
+  padding: 0.34rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  color: #f3f3f3;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.main-nav__link.is-active {
+  background: #f2f2f2;
+  color: #101010;
+}
+
+.main-nav__link:hover {
+  background: #2f2f2f;
+}
+
+.hero__title {
+  margin-bottom: 0;
+  text-align: center;
+  font-size: clamp(4rem, 18vw, 15rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.045em;
+}
+
+.hero__text {
+  font-size: clamp(0.98rem, 1.3vw, 1.9rem);
+  line-height: 1.45;
+}
+
+.hero__text--left {
+  max-width: 32ch;
+}
+
+.hero__text--right {
+  max-width: 29ch;
+  justify-self: end;
+  text-align: right;
+}
+
+.hero__image {
+  max-width: min(52vw, 720px);
+  max-height: 72vh;
+  object-fit: contain;
+}
+
+.hero__scroll {
+  font-weight: 600;
+  color: #2b2b2b;
+}
+
+.hero__image-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.hero__meta {
+  margin-top: 0.6rem;
+}
+
+.about-layout__title {
+  grid-area: title;
+}
+
+.about-layout__eyebrow {
+  margin-bottom: 0.35rem;
+  font-size: 1rem;
+  color: #232323;
+}
+
+.about-layout__heading {
+  max-width: 11ch;
+  font-size: clamp(2.2rem, 4.8vw, 4.2rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+.about-layout__media {
+  grid-area: media;
+  border-radius: 24px;
+  background: #d6d8d4;
+  overflow: hidden;
+}
+
+.about-layout__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+}
+
+.about-layout__text {
+  grid-area: text;
+  max-width: 62ch;
+  color: #404040;
+}
+
+.about-layout__text p + p {
+  margin-top: 1.1rem;
+}
+
+.section__title--blue {
+  color: #4f6ee7;
+}
+
+.section__title--md {
+  font-size: clamp(2rem, 4.2vw, 3.4rem);
+}
+
+.section__title--sm {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+}
+
+.resume-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.resume-head .section__title {
+  margin-bottom: 0;
+}
+
+.resume-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 0.95rem;
+  border: 1px solid #4f6ee7;
+  border-radius: 999px;
+  font-weight: 700;
+  color: #4f6ee7;
+  background: #eef2ff;
+}
+
+.resume-download-btn:hover {
+  background: #dfe7ff;
+}
+
+.resume-card + .resume-card {
+  margin-top: var(--space-6);
+}
+
+.resume-card h3 {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.resume-card__role {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.resume-card__time {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #808080;
+}
+
+.resume-list {
+  margin-top: 0.7rem;
+  padding-left: 1.2rem;
+  list-style: disc;
+}
+
+.resume-list li {
+  margin-bottom: 0.45rem;
+}
+
+.resume-social {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.resume-social a {
+  color: #2f3443;
+  font-weight: 600;
+}
+
+.section-projects .section__title,
+.section-projects .section__text {
+  color: var(--text-on-dark);
+}
+
+.project-card {
+  overflow: hidden;
+  border-radius: 1rem;
+  background: #ffffff;
+}
+
+.project-card__link {
+  display: block;
+  color: inherit;
+}
+
+.project-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.project-card h3,
+.project-card p {
+  padding-inline: 0.85rem;
+}
+
+.project-card h3 {
+  margin-top: 0.7rem;
+  margin-bottom: 0.2rem;
+  font-size: 1.1rem;
+}
+
+.project-card p {
+  margin-bottom: 1rem;
+  color: #4b4b4b;
+}
+
+.footer-cta--simple {
+  background: #111111;
+}
+
+.contact-panel {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.contact-panel__eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #9fa3b0;
+}
+
+.contact-panel__title {
+  margin-top: 0.2rem;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: #ffffff;
+}
+
+.contact-panel__desc {
+  margin-top: 0.35rem;
+  color: #ced2de;
+}
+
+.contact-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.7rem 1rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-weight: 700;
+}
+
+.contact-btn--primary {
+  background: #f3ec31;
+  color: #0f0f0f;
+}
+
+.contact-btn--secondary {
+  border-color: #5d6272;
+  color: #eceef6;
+}
+
+.contact-panel__list {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+}
+
+.contact-panel__list li {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.contact-panel__list span {
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #858b9d;
+}
+
+.contact-panel__list a {
+  color: #f2f3f8;
+}
+
+.contact-panel__copy {
+  color: #9ca1b1;
+  font-size: 0.92rem;
+}
+
+.contact-map {
+  border: 1px solid #2a2d36;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  min-height: 260px;
+  border: 0;
+}
+
+@media (min-width: 768px) {
+  .main-nav__brand {
+    display: none;
+  }
+
+  .main-nav {
+    justify-content: center;
+  }
+
+  .main-nav__list {
+    padding: 0.26rem;
+    border: 2px solid #0e0f12;
+    box-shadow: none;
+  }
+
+  .hero__text--left {
+    position: absolute;
+    left: 0;
+    top: 34%;
+    text-align: left;
+    max-width: 31ch;
+  }
+
+  .hero__text--right {
+    position: absolute;
+    right: 0;
+    top: 34%;
+    text-align: right;
+    max-width: 28ch;
+  }
+
+  .hero__image-wrap {
+    position: absolute;
+    left: 50%;
+    bottom: 3.6rem;
+    width: min(56vw, 740px);
+    transform: translateX(-50%);
+    margin-top: 0;
+  }
+
+  .hero__title {
+    padding-top: 4.6rem;
+  }
+
+  .hero__meta {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0.8rem;
+  }
+
+  .about-layout__heading {
+    margin-top: 0.1rem;
+  }
+
+  .about-layout__media {
+    min-height: clamp(420px, 40vw, 560px);
+  }
+
+  .contact-map iframe {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 767px) {
+  .about-layout__media img {
+    max-height: 520px;
+  }
+}
